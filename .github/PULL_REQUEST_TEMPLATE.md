@@ -2,8 +2,6 @@
 
 <!--- Describe what your RFNoC OOT brings to the table! -->
 
-
-
 ## Noc Shop Competition
 
 <!--- Enter your contribution to the competition to win a USRP B310! -->
